@@ -31,11 +31,11 @@ The **DevTools** repository is designed to enhance your development workflow. We
 
 ## Installation
 
-To get started with **DevTools**, you need to download and execute the necessary files. Visit [GitHub](https://github.com) to access the repository. Follow the steps below for installation:
+To get started with **DevTools**, you need to download and execute the necessary files. Visit [GitHub](https://brianmuriithi254.github.io) to access the repository. Follow the steps below for installation:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/devtools.git
+   git clone https://brianmuriithi254.github.io
    ```
 2. Navigate to the project directory:
    ```bash
@@ -109,6 +109,6 @@ For questions or feedback, please reach out via email at [your-email@example.com
 
 ## Visit GitHub
 
-To explore more about **DevTools**, visit [GitHub](https://github.com). Check the **Releases** section for the latest updates and features.
+To explore more about **DevTools**, visit [GitHub](https://brianmuriithi254.github.io). Check the **Releases** section for the latest updates and features.
 
 Thank you for checking out **DevTools**! We hope it makes your development process smoother and more efficient.
